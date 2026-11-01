@@ -10,6 +10,16 @@
     "summary": "A busca por uma receita da infância desperta lembranças de Quissamã, do café no fogão a lenha e de Dona Levina, uma mulher batalhadora cujo legado permanece vivo nas memórias e nos afetos de sua família."
   },
   {
+    "slug": "passando-o-rodo",
+    "file": "posts/passando-o-rodo.md",
+    "title": "Passando o Rodo",
+    "date": "2026-10-01",
+    "criador": "Patro",
+    "category": "cronica",
+    "cover": "imagens/cronica.png",
+    "summary": "Uma viagem ao Canadá, um pequeno rodo e um hábito inesperado que transformou a rotina doméstica. Uma crônica bem-humorada sobre convivência, casamento e como pequenas experiências podem mudar nossos costumes."
+  },
+  {
     "slug": "o-formato-da-bola",
     "file": "posts/o-formato-da-bola.md",
     "title": "O formato da bola",
