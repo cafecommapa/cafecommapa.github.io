@@ -1,5 +1,15 @@
 [
   {
+    "slug": "e-verao-bom-sinal",
+    "file": "posts/e-verao-bom-sinal.md",
+    "title": "É verão, bom sinal...",
+    "date": "2026-12-29",
+    "criador": "Patro",
+    "category": "cronica",
+    "cover": "imagens/cronica.png",
+    "summary": "Entre noites abafadas, ventiladores impotentes e um sol que parece perseguir cada cômodo da casa, uma crônica bem-humorada sobre os excessos do verão e o desafio de sobreviver às ondas de calor sem perder a paciência."
+  },
+  {
     "slug": "pelos-de-gatos",
     "file": "posts/pelos-de-gatos.md",
     "title": "Pelos de gatos",
